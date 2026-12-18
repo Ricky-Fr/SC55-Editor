@@ -79,10 +79,7 @@ I tested the editor using two different MIDI interfaces:
 
 Both worked perfectly.
 
-<br>
-
 However, I encountered several issues with my SC-55, which appeared to be in an unstable state, as it was not receiving SysEx messages.
-
 The device was responding correctly to Program Change and Control Change messages, but **not to SysEx messages**. 
 Despite performing several full factory resets, the problem persisted regardless of which MIDI interface I used.
 After carefully reviewing the SC-55 documentation, I decided to try a different approach. I first performed an **Init MT-32** reset, followed by an **Init GS** reset.
