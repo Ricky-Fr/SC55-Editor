@@ -68,6 +68,41 @@ To test the editor without relying on physical hardware, I used a software emula
 
 > ⚠️ **Important Note**: The emulator uses `loopMIDI` as its input device. Make sure to disable all other MIDI devices in your setup before launching the emulator to avoid conflicts. When playing keyboard in Ableton, please don't select 'track' for the virtual port in input.
 
+
+## 3. Hardware Testing with the Roland SC-55
+
+Testing on the actual SC-55 hardware was successful!
+
+I tested the editor using two different MIDI interfaces:
+- **CME U6 MIDI Pro**
+- **Roland UM-ONE MK2**
+
+Both worked perfectly.
+
+<br>
+
+However, I encountered several issues with my SC-55, which appeared to be in an unstable state, as it was not receiving SysEx messages.
+
+The device was responding correctly to Program Change and Control Change messages, but **not to SysEx messages**. 
+Despite performing several full factory resets, the problem persisted regardless of which MIDI interface I used.
+After carefully reviewing the SC-55 documentation, I decided to try a different approach. I first performed an **Init MT-32** reset, followed by an **Init GS** reset.
+
+This apparently cleared some internal configuration issue, because the SC-55 immediately started receiving SysEx messages correctly.
+
+<br>
+
+### How to Perform Init MT-32 and Init GS Resets
+
+**Init MT-32:**
+1. Turn off the SC-55.
+2. Press and hold the **left INSTRUMENT button**.
+3. Turn on the SC-55 while keeping the button pressed.
+
+**Init GS:**
+1. Turn off the SC-55.
+2. Press and hold the **right INSTRUMENT button**.
+3. Turn on the SC-55 while keeping the button pressed.
+
 ---
 
 ## 📄 License
